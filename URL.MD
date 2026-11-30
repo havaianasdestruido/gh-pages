@@ -1,6 +1,6 @@
 # Repo websites
 
-Auto-generated weekly. Repos with a website URL set on their repo page: **53**
+Auto-generated weekly. Repos with a website URL set on their repo page: **63**
 
 | Repo | URL |
 |------|-----|
@@ -11,31 +11,40 @@ Auto-generated weekly. Repos with a website URL set on their repo page: **53**
 | [havaianasdestruido/CivilConection-Fernando](https://github.com/havaianasdestruido/CivilConection-Fernando) | <https://civilconection.vercel.app> |
 | [havaianasdestruido/EZInfiniteYTLive](https://github.com/havaianasdestruido/EZInfiniteYTLive) | <https://pato.is-a.dev/EZInfiniteYTLive/> |
 | [havaianasdestruido/FNF-PeoteView](https://github.com/havaianasdestruido/FNF-PeoteView) | <https://itookittoofar.com> |
-| [havaianasdestruido/FNF-Phoenix-Engine](https://github.com/havaianasdestruido/FNF-Phoenix-Engine) | <http://pato.is-a.dev/> |
+| [havaianasdestruido/FNF-Phoenix-Engine](https://github.com/havaianasdestruido/FNF-Phoenix-Engine) | <http://pato.is-a.dev/FNF-Phoenix-Engine/> |
 | [havaianasdestruido/Giggles-Shit](https://github.com/havaianasdestruido/Giggles-Shit) | <https://pato.is-a.dev/Giggles-Shit/> |
+| [havaianasdestruido/Kuack-1.8](https://github.com/havaianasdestruido/Kuack-1.8) | <http://pato.is-a.dev/Kuack-1.8/> |
 | [havaianasdestruido/MeatyMod](https://github.com/havaianasdestruido/MeatyMod) | <https://pato.is-a.dev/MeatyMod/> |
 | [havaianasdestruido/OdontoAura](https://github.com/havaianasdestruido/OdontoAura) | <https://odonto-aura-frontend.vercel.app> |
 | [havaianasdestruido/PWSV](https://github.com/havaianasdestruido/PWSV) | <https://pato.is-a.dev/PWSV/> |
 | [havaianasdestruido/PersonaDB](https://github.com/havaianasdestruido/PersonaDB) | <https://pato.is-a.dev/PersonaDB/> |
+| [havaianasdestruido/Portugol-Studio](https://github.com/havaianasdestruido/Portugol-Studio) | <http://univali-lite.github.io/Portugol-Studio/> |
+| [havaianasdestruido/Postal2WASM](https://github.com/havaianasdestruido/Postal2WASM) | <http://pato.is-a.dev/Postal2WASM/> |
 | [havaianasdestruido/R2K16](https://github.com/havaianasdestruido/R2K16) | <https://pato.is-a.dev/R2K16/> |
 | [havaianasdestruido/Servidor-Perfeito](https://github.com/havaianasdestruido/Servidor-Perfeito) | <https://pato.is-a.dev/Servidor-Perfeito/> |
 | [havaianasdestruido/TermuxUbuntuPRoot](https://github.com/havaianasdestruido/TermuxUbuntuPRoot) | <https://pato.is-a.dev/TermuxUbuntuPRoot/> |
 | [havaianasdestruido/Theseus-wasm](https://github.com/havaianasdestruido/Theseus-wasm) | <https://teamuix.net> |
 | [havaianasdestruido/WAL-skill](https://github.com/havaianasdestruido/WAL-skill) | <https://pato.is-a.dev/WAL-skill/> |
 | [havaianasdestruido/WASMNux](https://github.com/havaianasdestruido/WASMNux) | <https://pato.is-a.dev/WASMNux/> |
+| [havaianasdestruido/WasmNUX-v2](https://github.com/havaianasdestruido/WasmNUX-v2) | <http://pato.is-a.dev/WasmNUX-v2/> |
 | [havaianasdestruido/WebRadioFM](https://github.com/havaianasdestruido/WebRadioFM) | <https://pato.is-a.dev/WebRadioFM/> |
 | [havaianasdestruido/WindowsMovieMakerDecomp](https://github.com/havaianasdestruido/WindowsMovieMakerDecomp) | <https://pato.is-a.dev/WindowsMovieMakerDecomp/> |
+| [havaianasdestruido/abnt-skill](https://github.com/havaianasdestruido/abnt-skill) | <https://pato.is-a.dev/abnt-skill/> |
 | [havaianasdestruido/aero](https://github.com/havaianasdestruido/aero) | <https://pato.is-a.dev/aero/> |
 | [havaianasdestruido/aisearchhelpers](https://github.com/havaianasdestruido/aisearchhelpers) | <https://aisearchhelpers.com> |
 | [havaianasdestruido/apkdecomp-skill](https://github.com/havaianasdestruido/apkdecomp-skill) | <https://pato.is-a.dev/apkdecomp-skill/> |
+| [havaianasdestruido/arduino-roadmap](https://github.com/havaianasdestruido/arduino-roadmap) | <http://pato.is-a.dev/arduino-roadmap/> |
 | [havaianasdestruido/brnews-db](https://github.com/havaianasdestruido/brnews-db) | <https://pato.is-a.dev/brnews-db/> |
 | [havaianasdestruido/calculator](https://github.com/havaianasdestruido/calculator) | <https://calculator.platform.uno> |
+| [havaianasdestruido/chome-dino](https://github.com/havaianasdestruido/chome-dino) | <http://pato.is-a.dev/chome-dino/> |
+| [havaianasdestruido/estudos](https://github.com/havaianasdestruido/estudos) | <http://pato.is-a.dev/estudos/> |
 | [havaianasdestruido/freellmapi](https://github.com/havaianasdestruido/freellmapi) | <https://freellmapi.co> |
 | [havaianasdestruido/gh-pages](https://github.com/havaianasdestruido/gh-pages) | <https://pato.is-a.dev/gh-pages/> |
 | [havaianasdestruido/global-sitemap](https://github.com/havaianasdestruido/global-sitemap) | <https://pato.is-a.dev/global-sitemap/> |
 | [havaianasdestruido/havaianasdestruido.github.io](https://github.com/havaianasdestruido/havaianasdestruido.github.io) | <https://pato.is-a.dev/> |
 | [havaianasdestruido/haxeopenflhaxeflixel-skill](https://github.com/havaianasdestruido/haxeopenflhaxeflixel-skill) | <https://pato.is-a.dev/haxeopenflhaxeflixel-skill/> |
 | [havaianasdestruido/hemorroidabot](https://github.com/havaianasdestruido/hemorroidabot) | <https://pato.is-a.dev/hemorroidabot/> |
+| [havaianasdestruido/horizon](https://github.com/havaianasdestruido/horizon) | <https://playhorizon.dev> |
 | [havaianasdestruido/howtoscreenshot-steamdeck](https://github.com/havaianasdestruido/howtoscreenshot-steamdeck) | <https://screenshot.help> |
 | [havaianasdestruido/imgrep](https://github.com/havaianasdestruido/imgrep) | <https://pato.is-a.dev/imgrep/> |
 | [havaianasdestruido/is-a.bot](https://github.com/havaianasdestruido/is-a.bot) | <https://is-a.bot> |
@@ -45,6 +54,7 @@ Auto-generated weekly. Repos with a website URL set on their repo page: **53**
 | [havaianasdestruido/neo-nt5](https://github.com/havaianasdestruido/neo-nt5) | <https://pato.is-a.dev/neo-nt5/> |
 | [havaianasdestruido/orelha](https://github.com/havaianasdestruido/orelha) | <https://pato.is-a.dev/orelha/> |
 | [havaianasdestruido/osdbits-wasm](https://github.com/havaianasdestruido/osdbits-wasm) | <https://pato.is-a.dev/osdbits-wasm/> |
+| [havaianasdestruido/playsrc](https://github.com/havaianasdestruido/playsrc) | <https://playsrc.online> |
 | [havaianasdestruido/pm-claude-skills-opencode](https://github.com/havaianasdestruido/pm-claude-skills-opencode) | <https://mohitagw15856.github.io/pm-claude-skills/> |
 | [havaianasdestruido/pong-pop](https://github.com/havaianasdestruido/pong-pop) | <https://pato.is-a.dev/pong-pop/> |
 | [havaianasdestruido/pwn](https://github.com/havaianasdestruido/pwn) | <https://pato.is-a.dev/pwn/> |
