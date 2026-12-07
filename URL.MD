@@ -1,6 +1,6 @@
 # Repo websites
 
-Auto-generated weekly. Repos with a website URL set on their repo page: **63**
+Auto-generated weekly. Repos with a website URL set on their repo page: **67**
 
 | Repo | URL |
 |------|-----|
@@ -44,6 +44,7 @@ Auto-generated weekly. Repos with a website URL set on their repo page: **63**
 | [havaianasdestruido/havaianasdestruido.github.io](https://github.com/havaianasdestruido/havaianasdestruido.github.io) | <https://pato.is-a.dev/> |
 | [havaianasdestruido/haxeopenflhaxeflixel-skill](https://github.com/havaianasdestruido/haxeopenflhaxeflixel-skill) | <https://pato.is-a.dev/haxeopenflhaxeflixel-skill/> |
 | [havaianasdestruido/hemorroidabot](https://github.com/havaianasdestruido/hemorroidabot) | <https://pato.is-a.dev/hemorroidabot/> |
+| [havaianasdestruido/hl-engine-js](https://github.com/havaianasdestruido/hl-engine-js) | <http://pato.is-a.dev/hl-engine-js/> |
 | [havaianasdestruido/horizon](https://github.com/havaianasdestruido/horizon) | <https://playhorizon.dev> |
 | [havaianasdestruido/howtoscreenshot-steamdeck](https://github.com/havaianasdestruido/howtoscreenshot-steamdeck) | <https://screenshot.help> |
 | [havaianasdestruido/imgrep](https://github.com/havaianasdestruido/imgrep) | <https://pato.is-a.dev/imgrep/> |
@@ -67,3 +68,6 @@ Auto-generated weekly. Repos with a website URL set on their repo page: **63**
 | [havaianasdestruido/steamlogger](https://github.com/havaianasdestruido/steamlogger) | <https://pato.is-a.dev/steamlogger/> |
 | [havaianasdestruido/top100](https://github.com/havaianasdestruido/top100) | <https://pato.is-a.dev/top100/> |
 | [havaianasdestruido/vscode](https://github.com/havaianasdestruido/vscode) | <https://code.visualstudio.com> |
+| [havaianasdestruido/webXash-gamepad](https://github.com/havaianasdestruido/webXash-gamepad) | <http://pato.is-a.dev/webXash-gamepad/> |
+| [havaianasdestruido/xray-16-wasm](https://github.com/havaianasdestruido/xray-16-wasm) | <http://pato.is-a.dev/xray-16-wasm/> |
+| [havaianasdestruido/zone-vm](https://github.com/havaianasdestruido/zone-vm) | <http://pato.is-a.dev/zone-vm/> |
