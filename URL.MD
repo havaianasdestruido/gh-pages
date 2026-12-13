@@ -1,6 +1,6 @@
 # Repo websites
 
-Auto-generated weekly. Repos with a website URL set on their repo page: **67**
+Auto-generated weekly. Repos with a website URL set on their repo page: **73**
 
 | Repo | URL |
 |------|-----|
@@ -14,6 +14,7 @@ Auto-generated weekly. Repos with a website URL set on their repo page: **67**
 | [havaianasdestruido/FNF-Phoenix-Engine](https://github.com/havaianasdestruido/FNF-Phoenix-Engine) | <http://pato.is-a.dev/FNF-Phoenix-Engine/> |
 | [havaianasdestruido/Giggles-Shit](https://github.com/havaianasdestruido/Giggles-Shit) | <https://pato.is-a.dev/Giggles-Shit/> |
 | [havaianasdestruido/Kuack-1.8](https://github.com/havaianasdestruido/Kuack-1.8) | <http://pato.is-a.dev/Kuack-1.8/> |
+| [havaianasdestruido/Kuack-Multi](https://github.com/havaianasdestruido/Kuack-Multi) | <http://pato.is-a.dev/Kuack-Multi/> |
 | [havaianasdestruido/MeatyMod](https://github.com/havaianasdestruido/MeatyMod) | <https://pato.is-a.dev/MeatyMod/> |
 | [havaianasdestruido/OdontoAura](https://github.com/havaianasdestruido/OdontoAura) | <https://odonto-aura-frontend.vercel.app> |
 | [havaianasdestruido/PWSV](https://github.com/havaianasdestruido/PWSV) | <https://pato.is-a.dev/PWSV/> |
@@ -38,8 +39,10 @@ Auto-generated weekly. Repos with a website URL set on their repo page: **67**
 | [havaianasdestruido/calculator](https://github.com/havaianasdestruido/calculator) | <https://calculator.platform.uno> |
 | [havaianasdestruido/chome-dino](https://github.com/havaianasdestruido/chome-dino) | <http://pato.is-a.dev/chome-dino/> |
 | [havaianasdestruido/estudos](https://github.com/havaianasdestruido/estudos) | <http://pato.is-a.dev/estudos/> |
+| [havaianasdestruido/fortran-on-deathbed](https://github.com/havaianasdestruido/fortran-on-deathbed) | <http://pato.is-a.dev/fortran-on-deathbed/> |
 | [havaianasdestruido/freellmapi](https://github.com/havaianasdestruido/freellmapi) | <https://freellmapi.co> |
 | [havaianasdestruido/gh-pages](https://github.com/havaianasdestruido/gh-pages) | <https://pato.is-a.dev/gh-pages/> |
+| [havaianasdestruido/girias](https://github.com/havaianasdestruido/girias) | <http://pato.is-a.dev/girias/> |
 | [havaianasdestruido/global-sitemap](https://github.com/havaianasdestruido/global-sitemap) | <https://pato.is-a.dev/global-sitemap/> |
 | [havaianasdestruido/havaianasdestruido.github.io](https://github.com/havaianasdestruido/havaianasdestruido.github.io) | <https://pato.is-a.dev/> |
 | [havaianasdestruido/haxeopenflhaxeflixel-skill](https://github.com/havaianasdestruido/haxeopenflhaxeflixel-skill) | <https://pato.is-a.dev/haxeopenflhaxeflixel-skill/> |
@@ -50,8 +53,10 @@ Auto-generated weekly. Repos with a website URL set on their repo page: **67**
 | [havaianasdestruido/imgrep](https://github.com/havaianasdestruido/imgrep) | <https://pato.is-a.dev/imgrep/> |
 | [havaianasdestruido/is-a.bot](https://github.com/havaianasdestruido/is-a.bot) | <https://is-a.bot> |
 | [havaianasdestruido/js-bot-detector](https://github.com/havaianasdestruido/js-bot-detector) | <https://www.npmjs.com/package/@niksbanna/bot-detector> |
+| [havaianasdestruido/larp](https://github.com/havaianasdestruido/larp) | <http://pato.is-a.dev/larp/> |
 | [havaianasdestruido/manimce-claude](https://github.com/havaianasdestruido/manimce-claude) | <https://pato.is-a.dev/manimce-claude/> |
 | [havaianasdestruido/midi-skill](https://github.com/havaianasdestruido/midi-skill) | <https://pato.is-a.dev/midi-skill/> |
+| [havaianasdestruido/mm-wasm](https://github.com/havaianasdestruido/mm-wasm) | <https://momentum-mod.org> |
 | [havaianasdestruido/neo-nt5](https://github.com/havaianasdestruido/neo-nt5) | <https://pato.is-a.dev/neo-nt5/> |
 | [havaianasdestruido/orelha](https://github.com/havaianasdestruido/orelha) | <https://pato.is-a.dev/orelha/> |
 | [havaianasdestruido/osdbits-wasm](https://github.com/havaianasdestruido/osdbits-wasm) | <https://pato.is-a.dev/osdbits-wasm/> |
@@ -65,6 +70,7 @@ Auto-generated weekly. Repos with a website URL set on their repo page: **67**
 | [havaianasdestruido/scrobbleviz](https://github.com/havaianasdestruido/scrobbleviz) | <https://pato.is-a.dev/scrobbleviz/> |
 | [havaianasdestruido/sigma-click](https://github.com/havaianasdestruido/sigma-click) | <https://pato.is-a.dev/sigma-click/> |
 | [havaianasdestruido/sitemapping](https://github.com/havaianasdestruido/sitemapping) | <https://pato.is-a.dev/sitemapping/> |
+| [havaianasdestruido/socials](https://github.com/havaianasdestruido/socials) | <http://pato.is-a.dev/socials/> |
 | [havaianasdestruido/steamlogger](https://github.com/havaianasdestruido/steamlogger) | <https://pato.is-a.dev/steamlogger/> |
 | [havaianasdestruido/top100](https://github.com/havaianasdestruido/top100) | <https://pato.is-a.dev/top100/> |
 | [havaianasdestruido/vscode](https://github.com/havaianasdestruido/vscode) | <https://code.visualstudio.com> |
