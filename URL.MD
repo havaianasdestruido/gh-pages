@@ -1,6 +1,6 @@
 # Repo websites
 
-Auto-generated weekly. Repos with a website URL set on their repo page: **73**
+Auto-generated weekly. Repos with a website URL set on their repo page: **75**
 
 | Repo | URL |
 |------|-----|
@@ -33,6 +33,7 @@ Auto-generated weekly. Repos with a website URL set on their repo page: **73**
 | [havaianasdestruido/abnt-skill](https://github.com/havaianasdestruido/abnt-skill) | <https://pato.is-a.dev/abnt-skill/> |
 | [havaianasdestruido/aero](https://github.com/havaianasdestruido/aero) | <https://pato.is-a.dev/aero/> |
 | [havaianasdestruido/aisearchhelpers](https://github.com/havaianasdestruido/aisearchhelpers) | <https://aisearchhelpers.com> |
+| [havaianasdestruido/api-docs-pt-br](https://github.com/havaianasdestruido/api-docs-pt-br) | <https://lastfm-docs.github.io/api-docs/> |
 | [havaianasdestruido/apkdecomp-skill](https://github.com/havaianasdestruido/apkdecomp-skill) | <https://pato.is-a.dev/apkdecomp-skill/> |
 | [havaianasdestruido/arduino-roadmap](https://github.com/havaianasdestruido/arduino-roadmap) | <http://pato.is-a.dev/arduino-roadmap/> |
 | [havaianasdestruido/brnews-db](https://github.com/havaianasdestruido/brnews-db) | <https://pato.is-a.dev/brnews-db/> |
@@ -58,6 +59,7 @@ Auto-generated weekly. Repos with a website URL set on their repo page: **73**
 | [havaianasdestruido/midi-skill](https://github.com/havaianasdestruido/midi-skill) | <https://pato.is-a.dev/midi-skill/> |
 | [havaianasdestruido/mm-wasm](https://github.com/havaianasdestruido/mm-wasm) | <https://momentum-mod.org> |
 | [havaianasdestruido/neo-nt5](https://github.com/havaianasdestruido/neo-nt5) | <https://pato.is-a.dev/neo-nt5/> |
+| [havaianasdestruido/nfsu2-web-revival](https://github.com/havaianasdestruido/nfsu2-web-revival) | <https://nfsu2.xyz/> |
 | [havaianasdestruido/orelha](https://github.com/havaianasdestruido/orelha) | <https://pato.is-a.dev/orelha/> |
 | [havaianasdestruido/osdbits-wasm](https://github.com/havaianasdestruido/osdbits-wasm) | <https://pato.is-a.dev/osdbits-wasm/> |
 | [havaianasdestruido/playsrc](https://github.com/havaianasdestruido/playsrc) | <https://playsrc.online> |
