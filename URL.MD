@@ -1,6 +1,6 @@
 # Repo websites
 
-Auto-generated weekly. Repos with a website URL set on their repo page: **75**
+Auto-generated weekly. Repos with a website URL set on their repo page: **76**
 
 | Repo | URL |
 |------|-----|
@@ -76,6 +76,7 @@ Auto-generated weekly. Repos with a website URL set on their repo page: **75**
 | [havaianasdestruido/steamlogger](https://github.com/havaianasdestruido/steamlogger) | <https://pato.is-a.dev/steamlogger/> |
 | [havaianasdestruido/top100](https://github.com/havaianasdestruido/top100) | <https://pato.is-a.dev/top100/> |
 | [havaianasdestruido/vscode](https://github.com/havaianasdestruido/vscode) | <https://code.visualstudio.com> |
+| [havaianasdestruido/wasmboy](https://github.com/havaianasdestruido/wasmboy) | <http://pato.is-a.dev/wasmboy/> |
 | [havaianasdestruido/webXash-gamepad](https://github.com/havaianasdestruido/webXash-gamepad) | <http://pato.is-a.dev/webXash-gamepad/> |
 | [havaianasdestruido/xray-16-wasm](https://github.com/havaianasdestruido/xray-16-wasm) | <http://pato.is-a.dev/xray-16-wasm/> |
 | [havaianasdestruido/zone-vm](https://github.com/havaianasdestruido/zone-vm) | <http://pato.is-a.dev/zone-vm/> |
