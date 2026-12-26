@@ -1,0 +1,10 @@
+# Jekyll site configuration for the gh-pages index.
+# Without this file the site had no title/description of its own: the home
+# page was titled just "gh-pages" and neither page had a meta description.
+# url + baseurl make canonical/og:url point at the pato.is-a.dev path that
+# actually serves this project site.
+title: "Repo websites — havaianasdestruido"
+description: "Index of all websites hosted from havaianasdestruido's GitHub repositories, with the live URL of each project site."
+url: "https://pato.is-a.dev"
+baseurl: "/gh-pages"
+lang: "en"
