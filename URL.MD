@@ -47,7 +47,7 @@ Auto-generated weekly. Repos with a website URL set on their repo page: **80**
 | [havaianasdestruido/freellmapi](https://github.com/havaianasdestruido/freellmapi) | <https://freellmapi.co> |
 | [havaianasdestruido/gh-pages](https://github.com/havaianasdestruido/gh-pages) | <https://pato.is-a.dev/gh-pages/> |
 | [havaianasdestruido/girias](https://github.com/havaianasdestruido/girias) | <http://pato.is-a.dev/girias/> |
-| [havaianasdestruido/global-sitemap](https://github.com/havaianasdestruido/global-sitemap) | <https://pato.is-a.dev/global-sitemap/> |
+| [havaianasdestruido/global-sitemap](https://github.com/havaianasdestruido/global-sitemap) | <https://pato.is-a.dev/global-sitemap/sitemap.xml> |
 | [havaianasdestruido/havaianasdestruido.github.io](https://github.com/havaianasdestruido/havaianasdestruido.github.io) | <https://pato.is-a.dev/> |
 | [havaianasdestruido/haxeopenflhaxeflixel-skill](https://github.com/havaianasdestruido/haxeopenflhaxeflixel-skill) | <https://pato.is-a.dev/haxeopenflhaxeflixel-skill/> |
 | [havaianasdestruido/hemorroidabot](https://github.com/havaianasdestruido/hemorroidabot) | <https://pato.is-a.dev/hemorroidabot/> |
